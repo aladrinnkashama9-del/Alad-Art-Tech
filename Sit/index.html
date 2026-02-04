@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alad'Art Tech | Expertise 360°</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Alad'Art <span style="color: var(--secondary);">Tech</span></div>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#espace-client">Espace Client</a></li>
+            <li><a href="#devis">Commandes</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="accueil" class="hero">
+        <div class="hero-content">
+            <h1>Alad’Art Tech : Votre partenaire pour des solutions informatiques complètes et innovantes</h1>
+            <p>Qualité | Accessibilité | Innovation</p>
+            <div class="cta-buttons">
+                <a href="#services" class="btn-primary">Découvrir nos services</a>
+                <a href="#devis" class="btn-secondary">S'inscrire à une formation</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="info-bar">
+        <div class="news">
+            <strong>ACTU :</strong> Prochaine session de formation en Infographie le 15 mars ! 
+            <button onclick="location.href='#devis'">Réserver</button>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2 class="section-title">Nos Produits & Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>💻 Services Informatiques</h3>
+                <ul>
+                    <li>Bureautique (Saisie, Impression)</li>
+                    <li>Infographie (Logos, Banderoles)</li>
+                    <li>Développement Logiciel & BD</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🛠 Maintenance & Sécurité</h3>
+                <ul>
+                    <li>Diagnostic & Réparation PC/Tel</li>
+                    <li>Déverrouillage d'appareils</li>
+                    <li>Sécurisation de données</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🎓 Formations</h3>
+                <ul>
+                    <li>Bureautique & Infographie</li>
+                    <li>Maintenance technique</li>
+                    <li>Langues (Anglais, Français)</li>
+                </ul>
+            </div>
+           <section id="boutique" class="container">
+    <h2 class="section-title">Équipements & Accessoires</h2>
+    <div class="shop-grid">
+        <div class="product-card">
+            <div class="badge">Disponible</div>
+            <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=300&q=80" alt="Ordinateur Portable">
+            <div class="product-info">
+                <h4>Ordinateur Laptop Pro</h4>
+                <p>Performant pour bureautique et graphisme.</p>
+                <span class="price">Prix sur devis</span>
+                <button onclick="commanderProduit('Ordinateur Laptop Pro')" class="btn-shop">Commander</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="badge">Promo</div>
+            <img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?auto=format&fit=crop&w=300&q=80" alt="Smartphone">
+            <div class="product-info">
+                <h4>Smartphone Android</h4>
+                <p>Dernière génération, garantie 12 mois.</p>
+                <span class="price">Prix sur devis</span>
+                <button onclick="commanderProduit('Smartphone Android')" class="btn-shop">Commander</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=300&q=80" alt="Clé USB">
+            <div class="product-info">
+                <h4>Accessoires Tech</h4>
+                <p>Clés USB, Chargeurs, Disques Externes.</p>
+                <span class="price">À partir de 15 000 Fc</span>
+                <button onclick="commanderProduit('Pack Accessoires Tech')" class="btn-shop">Commander</button>
+            </div>
+        </div>
+    </div>
+</section>
+        </div>
+    <section id="portfolio" class="container">
+    <h2 class="section-title">Nos Réalisations (Portfolio)</h2>
+    <div class="portfolio-grid">
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=500&q=60" alt="Logo Design">
+            <div class="portfolio-overlay">
+                <h4>Identité Visuelle</h4>
+                <p>Création de logos pour entreprises locales, Conception des: Flyer, Affiche et autres.</p>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=60" alt="Logiciel">
+            <div class="portfolio-overlay">
+                <h4>Gestion de Stock</h4>
+                <p>Logiciel sur mesure en Python/SQL.</p>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1597733336794-12d05021d510?auto=format&fit=crop&w=500&q=60" alt="Réseau">
+            <div class="portfolio-overlay">
+                <h4>Installation Réseau</h4>
+                <p>Configuration complète d'un parc informatique.</p>
+            </div>
+        </div>
+    </div>
+    <div style="text-align: center; margin-top: 30px;">
+        <a href="#" class="btn-primary">Voir plus de projets</a>
+    </div>
+    </section>
+    </section>
+
+    <section id="espace-client" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Espace Client & Apprenant</h2>
+            <div class="user-tools">
+                <div class="tool-box">
+                    <h4>Suivi de Réparation</h4>
+                    <form onsubmit="alert('Recherche en cours...'); return false;">
+                        <input type="text" placeholder="N° de ticket (ex: ADT-2024)">
+                        <button type="submit" class="btn-small">Vérifier</button>
+                    </form>
+                </div>
+                <div class="tool-box">
+                    <h4>Espace Apprenant</h4>
+                    <button class="btn-small">Consulter les horaires</button>
+                    <button class="btn-small secondary">Supports PDF</button>
+                </div>
+                <div class="tool-box">
+                    <h4>Conseils d'Expert</h4>
+                    <p>Comment entretenir votre batterie de PC ? <a href="#">Lire l'article</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="devis" class="container">
+        <h2 class="section-title">Faire une demande</h2>
+        <div class="form-container">
+            <form id="orderForm">
+                <label>Type de demande</label>
+                <select>
+                    <option>Demande de Devis (Infographie/Maintenance)</option>
+                    <option>Pré-commande de Matériel</option>
+                    <option>Inscription en Formation</option>
+                </select>
+                <input type="text" placeholder="Nom complet" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Détails de votre besoin..."></textarea>
+                <button type="submit" class="btn-primary">Envoyer la demande</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact">
+                <div class="container footer-grid">
+    <section id="temoignages" class="container bg-light">
+    <h2 class="section-title">Ce que disent nos clients</h2>
+    <div class="testimonials-grid">
+        <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p>Grâce à la formation en infographie d'Alad'Art Tech, j'ai pu lancer mon propre business de création de logos. Une équipe très pédagogue !</p>
+            <div class="client-info">
+                <strong>Mutombo T.</strong>
+                <span>Entrepreneur</span>
+            </div>
+        </div>
+        <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p>Réparation de mon ordinateur portable en un temps record. Professionnalisme et transparence sur les prix. Je recommande vivement.</p>
+            <div class="client-info">
+                <strong>Harnold HT.</strong>
+                <span>Étudiante</span>
+            </div>
+        </div>
+        <div class="testimonial-card">
+            <div class="quote-icon">“</div>
+            <p>Le meilleur endroit pour acheter du matériel informatique fiable. Le service après-vente est exceptionnel et très réactif.</p>
+            <div class="client-info">
+                <strong>Jean Kamisemba.</strong>
+                <span>Etudiant</span>
+            </div>
+        </div>
+    </div>
+</section>
+            <div>
+                <h3>Alad'Art Tech</h3>
+                <p>📍 Siège Social, Rue de l'Innovation</p>
+                <p>📞 +243 990 931 630</p>
+                <p>📧 contact@aladart-tech.com</p>
+            </div>
+            <div>
+                <h3>Horaires</h3>
+                <p>Lun - Ven: 08h00 - 18h00</p>
+                <p>Samedi: 09h00 - 14h00</p>
+            </div>
+            <div>
+                <h3>Suivez-nous</h3>
+                <div class="mt-4 flex justify-center md:justify-start space-x-4">
+                    <div class="socials">
+                    <a href="#">Facebook</a> | <a href="#">LinkedIn</a>
+                </div>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 Alad'Art Tech - Tous droits réservés.</p>
+    </footer>
+
+<script>
+    function commanderProduit(nomProduit) {
+        // 1. Trouver le champ de texte du formulaire
+        const champTexte = document.getElementById('details-besoin');
+        
+        // 2. Remplir le champ avec le nom du produit
+        champTexte.value = "Bonjour Alad'Art Tech, je souhaite commander le produit suivant : " + nomProduit;
+        
+        // 3. Faire défiler la page doucement vers le formulaire
+        document.getElementById('devis').scrollIntoView({ behavior: 'smooth' });
+        
+        // 4. Mettre le focus sur le champ pour que l'utilisateur puisse continuer à écrire
+        champTexte.focus();
+    }
+    // Afficher le pop-up après 10 secondes (10000 millisecondes)
+setTimeout(function() {
+    document.getElementById('promoPopup').style.display = 'flex';
+}, 10000);
+
+// Fonction pour fermer le pop-up
+function closePopup() {
+    document.getElementById('promoPopup').style.display = 'none';
+}
+
+// Fonction pour rediriger et remplir le formulaire
+function profiterOffre() {
+    closePopup();
+    const champTexte = document.getElementById('details-besoin');
+    champTexte.value = "Bonjour, je souhaite profiter de la réduction de 15% pour une formation !";
+    document.getElementById('devis').scrollIntoView({ behavior: 'smooth' });
+    champTexte.focus();
+}
+</script>
+<div id="promoPopup" class="popup-overlay">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <div class="popup-badge">OFFRE SPÉCIALE</div>
+        <h2>Envie de vous former ?</h2>
+        <p>Inscrivez-vous aujourd'hui et bénéficiez de <strong>15% de réduction</strong> sur votre première formation en <strong>Infographie</strong> ou <strong>Bureautique</strong> !</p>
+        <button onclick="profiterOffre()" class="btn-primary">J'en profite maintenant</button>
+    </div>
+</div>
+
+</body>
+</html>
